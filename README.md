@@ -1,9 +1,11 @@
+
+
 # KerGNNs: Interpretable Graph Neural Networks with Graph Kernels
 This repository is the official PyTorch implementation of "KerGNNs: Interpretable Graph Neural Networks with Graph Kernels", Aosong Feng, Chenyu You, Shiqiang Wang, Leandros Tassiulas, AAAI 2022 [link] (https://arxiv.org/abs/2201.00491).
 
 
 ## Installation
-Install PyTorch following the instuctions on the [official website] (https://pytorch.org/). The code has been tested over PyTorch 1.6.0 version.
+Install PyTorch following the instructions on the [official website] (https://pytorch.org/). The code has been tested over PyTorch 1.6.0 version.
 
 Then install the other dependencies.
 ```
